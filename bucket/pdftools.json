@@ -1,18 +1,18 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "description": "PDF toolkit that replaces pdftk, pdfjam and ImageMagick convert",
     "homepage": "https://github.com/WilliamOtieno/pdftools",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WilliamOtieno/pdftools/releases/download/v0.4.0/pdftools-0.4.0-windows-x86_64.zip",
-            "hash": "587f1cd1074e5f8b6cec560c0072418a7104ae7c51e4c1b4b7be94e240d7c4c5",
-            "extract_dir": "pdftools-0.4.0-windows-x86_64"
+            "url": "https://github.com/WilliamOtieno/pdftools/releases/download/v0.5.0/pdftools-0.5.0-windows-x86_64.zip",
+            "hash": "ffe2eb7c954781b0027e8e3ec5b94867dea90dfd0e49969115de88a1ba74dddb",
+            "extract_dir": "pdftools-0.5.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/WilliamOtieno/pdftools/releases/download/v0.4.0/pdftools-0.4.0-windows-aarch64.zip",
-            "hash": "4bbdcdf3c46fbcc342d560ffb783294209905bd51d06ce530c903082629a9934",
-            "extract_dir": "pdftools-0.4.0-windows-aarch64"
+            "url": "https://github.com/WilliamOtieno/pdftools/releases/download/v0.5.0/pdftools-0.5.0-windows-aarch64.zip",
+            "hash": "ae6c0d04c457c211f20774bf5f52288ca682150880cd1427558b370a5c4804e5",
+            "extract_dir": "pdftools-0.5.0-windows-aarch64"
         }
     },
     "bin": "pdftools.exe",
